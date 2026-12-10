@@ -1,4 +1,4 @@
-const SOURCE_URL = "https://raw.githubusercontent.com/JustSomeGuest/Scripts/Main/Utilities/CPanel/Init.lua";
+const SOURCE_URL = "https://rbxscriptz.pages.dev/raw/Utilities/CPanel/Init.lua";
 
 export async function onRequestGet() {
     try {
